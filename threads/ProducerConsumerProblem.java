@@ -29,7 +29,7 @@ public class ProducerConsumerProblem {
         }
     }
 
-    public void consumer() throws InterruptedException{
+    public void consume() throws InterruptedException{
         while (true){
             synchronized (this){
                 if (memoryBuffer.isEmpty()){
